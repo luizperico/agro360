@@ -1,16 +1,17 @@
 import 'package:logger/logger.dart';
 
 class AppLogger {
-  AppLogger._();
+  static final Logger _logger = Logger();
 
-  static final Logger instance = Logger(
-    printer: PrettyPrinter(
-      methodCount: 0,
-      errorMethodCount: 5,
-      lineLength: 100,
-      colors: true,
-      printEmojis: false,
-      printTime: true,
-    ),
-  );
+  static void info(String message) {
+    _logger.i(message);
+  }
+
+  static void warning(String message) {
+    _logger.w(message);
+  }
+
+  static void error(String message) {
+    _logger.e(message);
+  }
 }

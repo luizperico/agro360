@@ -1,0 +1,1 @@
+Escolhemos Isar em vez de Hive por oferecer consultas mais eficientes, índices, links entre coleções e melhor escalabilidade para o volume de dados esperado no Agro 360.
